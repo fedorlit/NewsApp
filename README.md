@@ -12,7 +12,11 @@
 
 ## Demo
 
+<div align="center">
+
 https://github.com/user-attachments/assets/ebe15d32-8e59-4fea-87c1-cc357c14cb81
+
+</div>
 
 | Inicio | Vista previa | Artículo |
 | :---: | :---: | :---: |
